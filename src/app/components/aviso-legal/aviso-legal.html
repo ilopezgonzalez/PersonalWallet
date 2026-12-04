@@ -1,0 +1,70 @@
+@if (abierto()) {
+  <div class="aviso-fondo" [class.saliendo]="saliendo()" (click)="aceptar()">
+    <div
+      class="aviso-caja"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="aviso-titulo"
+      aria-describedby="aviso-texto"
+      (click)="$event.stopPropagation()"
+    >
+      <div class="aviso-banner" aria-hidden="true"></div>
+      <span class="aviso-sello" aria-hidden="true">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.3"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z" />
+          <path d="M12 9v4" />
+          <path d="M12 17h.01" />
+        </svg>
+      </span>
+
+      <div class="aviso-cuerpo">
+        <span class="aviso-etiqueta aviso-anim" style="--d: 0">Antes de empezar</span>
+        <h2 id="aviso-titulo" class="aviso-anim" style="--d: 1">Proyecto con fines educativos</h2>
+
+        <p id="aviso-texto" class="aviso-intro aviso-anim" style="--d: 2">
+          PersonalWallet es un proyecto de carácter <strong>únicamente educativo</strong> y de
+          demostración. Por ello, su autor queda
+          <strong>exento de cualquier responsabilidad legal</strong>
+          derivada del uso de la aplicación o de la información que ofrece.
+        </p>
+
+        <ul class="aviso-puntos">
+          <li class="aviso-anim" style="--d: 3">
+            <span class="punto-icono punto-datos" aria-hidden="true">↻</span>
+            <span
+              >Los movimientos no se guardan: al recargar la página se pierden los cambios.</span
+            >
+          </li>
+          <li class="aviso-anim" style="--d: 4">
+            <span class="punto-icono punto-finanzas" aria-hidden="true">€</span>
+            <span
+              >No sustituye a una herramienta de contabilidad ni al asesoramiento financiero
+              profesional.</span
+            >
+          </li>
+          <li class="aviso-anim" style="--d: 5">
+            <span class="punto-icono punto-ejemplo" aria-hidden="true">!</span>
+            <span>Los movimientos que aparecen al entrar son datos de ejemplo.</span>
+          </li>
+        </ul>
+
+        <button
+          #botonAviso
+          type="button"
+          class="btn-aviso aviso-anim"
+          style="--d: 6"
+          (click)="aceptar()"
+        >
+          Entendido, continuar
+        </button>
+      </div>
+    </div>
+  </div>
+}
