@@ -60,11 +60,7 @@ Para ejecutar este proyecto en tu máquina local necesitas tener instalado [Node
 
 ## Despliegue
 
-La aplicación se publica en GitHub Pages de forma manual con el siguiente comando, que la compila y sube el resultado mediante `angular-cli-ghpages`:
-
-```bash
-npm run deploy
-```
+Cada push a la rama `master` publica automáticamente la aplicación en GitHub Pages mediante GitHub Actions.
 
 ## Autor y licencia
 
