@@ -13,6 +13,7 @@ import { FormsModule } from '@angular/forms';
 import { DecimalPipe } from '@angular/common';
 import { Header } from './components/header/header';
 import { Importe } from './components/importe/importe';
+import { AvisoLegal } from './components/aviso-legal/aviso-legal';
 
 import Chart from 'chart.js/auto';
 import type { BarElement, ScriptableContext } from 'chart.js';
@@ -56,7 +57,7 @@ interface MovimientoEliminado {
 
 @Component({
   selector: 'app-root',
-  imports: [Header, FormsModule, Importe, DecimalPipe],
+  imports: [Header, FormsModule, Importe, DecimalPipe, AvisoLegal],
   styleUrl: './app.css',
   templateUrl: './app.html',
 })
