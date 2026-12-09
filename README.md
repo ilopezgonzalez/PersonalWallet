@@ -26,7 +26,6 @@ Aplicación web desarrollada con Angular para controlar las finanzas personales:
 - **Gráficas:** Chart.js
 - **Tipografía:** Plus Jakarta Sans (Google Fonts)
 - **Despliegue:** GitHub Pages
-- **Asistencia al desarrollo:** Claude Code (Anthropic)
 
 ## Instalación y uso local
 
@@ -66,4 +65,4 @@ Cada push a la rama `master` publica automáticamente la aplicación en GitHub P
 
 © 2026 José Ignacio López González.
 
-El código de este proyecto se distribuye bajo la [licencia MIT](LICENSE)..
+El código de este proyecto se distribuye bajo la [licencia MIT](LICENSE).
