@@ -26,6 +26,7 @@ Aplicación web desarrollada con Angular para controlar las finanzas personales:
 - **Gráficas:** Chart.js
 - **Tipografía:** Plus Jakarta Sans (Google Fonts)
 - **Despliegue:** GitHub Pages
+- **Asistencia al desarrollo:** Claude Code (Anthropic)
 
 ## Instalación y uso local
 
